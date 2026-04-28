@@ -9,8 +9,7 @@
 
 ### 👨‍💻 About Me
 
-I'm a passionate **Full Stack Developer** with a strong background in designing scalable systems, cloud-native architecture, and automation at scale. I currently work as a **Senior Software Developer at [Appbroda](https://www.appbroda.com)** where I lead critical backend infrastructure and real-time systems contributing to multimillion-dollar product success.
-
+I'm a passionate **Full Stack Developer** with a strong background in designing scalable systems, cloud-native architecture, and automation. I currently work as a **Senior Software Developer at [Appbroda](https://www.appbroda.com)**
 🔧 I thrive on solving complex problems, building clean APIs, and designing data pipelines that power intelligent decision-making.
 
 🧑‍🏫 I’ve led dev teams, mentored peers, and taken full ownership of delivering stable, impactful products from scratch.
@@ -60,25 +59,6 @@ I'm a passionate **Full Stack Developer** with a strong background in designing 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ankushmishraji7&show_icons=true&theme=tokyonight" height="170" />
 </p>
-
----
-
-### 📂 Featured Projects @ Appbroda
-
-- 📊 **Scalable Reporting API**: Designed and implemented horizontal scaling for a critical reporting API, improving reliability and performance under load.  
-- 🔁 **ETL Pipelines for Attribution**: Built and maintained robust ETL pipelines for data attribution and analysis, enabling informed decision-making for internal teams and clients.  
-- 🤖 **Operational Automation**: Developed automation solutions that streamlined manual workflows, enhanced accuracy, and reduced engineering overhead.  
-- 🧠 **Product Ownership & Leadership**: Took complete ownership of product delivery, led a team of developers, mentored peers, and contributed hands-on to complex technical initiatives.  
-
-
----
-
-### 🧠 Learning & Certifications
-
-- 📚 AWS Fundamentals: Going Cloud Native – Amazon (2020)  
-- 🚀 New Product Development – IIT & Technion (2019)  
-
----
 
 ### 🤝 Let’s Connect
 
