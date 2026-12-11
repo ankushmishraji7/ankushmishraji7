@@ -1,0 +1,123 @@
+{
+  "cutoff": "2026-12-11T07:52:10Z",
+  "since": "2022-07-04",
+  "commits": 2502,
+  "added": 148821,
+  "deleted": 60678,
+  "repos": 27,
+  "commit_days": 637,
+  "years": {
+    "2022": 293,
+    "2023": 655,
+    "2024": 330,
+    "2025": 661,
+    "2026": 563
+  },
+  "hours": [
+    45,
+    29,
+    22,
+    4,
+    5,
+    10,
+    1,
+    22,
+    37,
+    74,
+    162,
+    177,
+    218,
+    222,
+    191,
+    244,
+    282,
+    241,
+    230,
+    132,
+    60,
+    27,
+    23,
+    44
+  ],
+  "weekdays": [
+    426,
+    428,
+    460,
+    455,
+    495,
+    180,
+    58
+  ],
+  "languages": {
+    "JavaScript": 114313,
+    "Python": 17762,
+    "TypeScript": 15539,
+    "Shell": 414,
+    "Java": 278,
+    "Config": 240,
+    "HTML": 230,
+    "CSS": 45
+  },
+  "areas": {
+    "adops": {
+      "name": "Ad Ops Console",
+      "tag": "GAM automation \u00b7 ad-unit & floor management",
+      "commits": 768,
+      "added": 41032,
+      "deleted": 23611,
+      "repos": 4,
+      "first": "2022-07-21",
+      "last": "2026-12-11"
+    },
+    "reports": {
+      "name": "Reporting & Data Pipelines",
+      "tag": "revenue reporting \u00b7 scrapers \u00b7 ETL",
+      "commits": 369,
+      "added": 15538,
+      "deleted": 8963,
+      "repos": 3,
+      "first": "2022-10-14",
+      "last": "2026-12-07"
+    },
+    "platform": {
+      "name": "Publisher Platform",
+      "tag": "admin & user consoles \u00b7 unit services",
+      "commits": 466,
+      "added": 35582,
+      "deleted": 10930,
+      "repos": 6,
+      "first": "2022-07-04",
+      "last": "2026-12-10"
+    },
+    "dam": {
+      "name": "Digital Asset Management",
+      "tag": "asset server \u00b7 creative variations",
+      "commits": 804,
+      "added": 36921,
+      "deleted": 13548,
+      "repos": 5,
+      "first": "2025-02-11",
+      "last": "2026-06-18"
+    },
+    "sdk": {
+      "name": "Mobile SDK & Mediation",
+      "tag": "Android SDK \u00b7 mediation adapters",
+      "commits": 37,
+      "added": 1112,
+      "deleted": 806,
+      "repos": 6,
+      "first": "2023-12-19",
+      "last": "2024-11-30"
+    },
+    "ai": {
+      "name": "AI & Revenue Optimization",
+      "tag": "agentic workflows \u00b7 margin automation",
+      "commits": 58,
+      "added": 18636,
+      "deleted": 2820,
+      "repos": 3,
+      "first": "2025-07-22",
+      "last": "2026-12-10"
+    }
+  }
+}
