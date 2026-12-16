@@ -7,25 +7,25 @@
   4,
   5
  ],
- "contributions": 7798,
- "commits": 2506,
- "added": 148884,
- "deleted": 60712,
- "prs": 687,
+ "contributions": 7802,
+ "commits": 2512,
+ "added": 152614,
+ "deleted": 60716,
+ "prs": 688,
  "reviews": 334,
  "repos": 27,
  "products": 6,
- "active_days": 882,
+ "active_days": 883,
  "calendar_days": 1627,
  "longest_streak": 13,
- "current_streak": 2,
+ "current_streak": 3,
  "longest_workday_streak": 29,
- "current_workday_streak": 8,
+ "current_workday_streak": 9,
  "best_day": {
   "date": "2022-08-24",
   "count": 87
  },
- "last_year": 1006,
+ "last_year": 1010,
  "hours": [
   45,
   29,
@@ -46,7 +46,7 @@
   283,
   241,
   230,
-  132,
+  138,
   60,
   27,
   23,
@@ -54,7 +54,7 @@
  ],
  "weekdays": [
   426,
-  428,
+  434,
   460,
   455,
   499,
@@ -62,7 +62,7 @@
   58
  ],
  "languages": {
-  "JavaScript": 114376,
+  "JavaScript": 118106,
   "Python": 17762,
   "TypeScript": 15539,
   "Shell": 414,
@@ -75,12 +75,12 @@
   "adops": {
    "name": "Ad Ops Console",
    "tag": "GAM automation \u00b7 ad-unit & floor management",
-   "commits": 769,
-   "added": 41035,
+   "commits": 772,
+   "added": 42284,
    "deleted": 23613,
    "repos": 4,
    "first": "2022-07-21",
-   "last": "2026-12-11"
+   "last": "2026-12-15"
   },
   "reports": {
    "name": "Reporting & Data Pipelines",
@@ -95,12 +95,12 @@
   "platform": {
    "name": "Publisher Platform",
    "tag": "admin & user consoles \u00b7 unit services",
-   "commits": 468,
-   "added": 35635,
-   "deleted": 10958,
+   "commits": 471,
+   "added": 38116,
+   "deleted": 10962,
    "repos": 6,
    "first": "2022-07-04",
-   "last": "2026-12-11"
+   "last": "2026-12-15"
   },
   "dam": {
    "name": "Digital Asset Management",
@@ -172,11 +172,11 @@
   },
   {
    "year": 2026,
-   "contributions": 962,
-   "commits": 567,
-   "prs": 131,
+   "contributions": 966,
+   "commits": 573,
+   "prs": 132,
    "reviews": 3,
-   "active_days": 182,
+   "active_days": 183,
    "live": true
   }
  ],
@@ -1651,7 +1651,7 @@
   ],
   [
    "2026-12-16",
-   0
+   4
   ]
  ]
 }
