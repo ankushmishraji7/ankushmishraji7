@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "company": "Appbroda",
  "role": "Senior Software Developer",
  "joined": "2022-07-04",
@@ -18,9 +18,9 @@
  "active_days": 885,
  "calendar_days": 1634,
  "longest_streak": 13,
- "current_streak": 1,
+ "current_streak": 0,
  "longest_workday_streak": 29,
- "current_workday_streak": 1,
+ "current_workday_streak": 0,
  "best_day": {
   "date": "2022-08-24",
   "count": 87
