@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "company": "Appbroda",
  "role": "Senior Software Developer",
  "joined": "2022-07-04",
@@ -7,11 +7,11 @@
   4,
   5
  ],
- "contributions": 7809,
- "commits": 2512,
- "added": 152614,
- "deleted": 60716,
- "prs": 693,
+ "contributions": 7817,
+ "commits": 2542,
+ "added": 169203,
+ "deleted": 63590,
+ "prs": 697,
  "reviews": 334,
  "repos": 27,
  "products": 6,
@@ -25,7 +25,7 @@
   "date": "2022-08-24",
   "count": 87
  },
- "last_year": 997,
+ "last_year": 1005,
  "hours": [
   45,
   29,
@@ -36,17 +36,17 @@
   1,
   22,
   37,
-  74,
-  162,
-  177,
+  80,
+  166,
+  181,
   218,
   222,
-  191,
-  247,
-  283,
+  196,
+  250,
+  285,
   241,
-  230,
-  138,
+  232,
+  142,
   60,
   27,
   23,
@@ -54,15 +54,15 @@
  ],
  "weekdays": [
   426,
-  434,
-  460,
-  455,
+  448,
+  463,
+  468,
   499,
   180,
   58
  ],
  "languages": {
-  "JavaScript": 118106,
+  "JavaScript": 134695,
   "Python": 17762,
   "TypeScript": 15539,
   "Shell": 414,
@@ -75,12 +75,12 @@
   "adops": {
    "name": "Ad Ops Console",
    "tag": "GAM automation \u00b7 ad-unit & floor management",
-   "commits": 772,
-   "added": 42284,
-   "deleted": 23613,
+   "commits": 790,
+   "added": 50484,
+   "deleted": 25009,
    "repos": 4,
    "first": "2022-07-21",
-   "last": "2026-12-15"
+   "last": "2026-12-24"
   },
   "reports": {
    "name": "Reporting & Data Pipelines",
@@ -95,12 +95,12 @@
   "platform": {
    "name": "Publisher Platform",
    "tag": "admin & user consoles \u00b7 unit services",
-   "commits": 471,
-   "added": 38116,
-   "deleted": 10962,
+   "commits": 483,
+   "added": 46505,
+   "deleted": 12440,
    "repos": 6,
    "first": "2022-07-04",
-   "last": "2026-12-15"
+   "last": "2026-12-24"
   },
   "dam": {
    "name": "Digital Asset Management",
@@ -172,9 +172,9 @@
   },
   {
    "year": 2026,
-   "contributions": 973,
-   "commits": 573,
-   "prs": 137,
+   "contributions": 981,
+   "commits": 603,
+   "prs": 141,
    "reviews": 3,
    "active_days": 186,
    "live": true
@@ -1655,7 +1655,7 @@
   ],
   [
    "2026-12-24",
-   2
+   10
   ]
  ]
 }
