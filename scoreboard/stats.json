@@ -16,7 +16,7 @@
  "repos": 27,
  "products": 6,
  "active_days": 886,
- "calendar_days": 1635,
+ "calendar_days": 1636,
  "longest_streak": 13,
  "current_streak": 1,
  "longest_workday_streak": 29,
@@ -1656,6 +1656,10 @@
   [
    "2026-12-24",
    10
+  ],
+  [
+   "2026-12-25",
+   0
   ]
  ]
 }
